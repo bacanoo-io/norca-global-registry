@@ -58,6 +58,25 @@
       },
       "description": "The OpenTelemetry Collector (contrib, Apache-2.0) on every node as a system job: host metrics, the metrics of the Norca agent (scraped, or pushed over OTLP to 127.0.0.1), NATS, Forgejo, the mTLS gateway, Consul and PostgreSQL found through the native catalog, an OTLP receiver for the applications on the node, everything exported to OpenObserve with the ingest credentials of the secret store over TLS trusting Norca's CA.",
       "listed": "2026-11-27"
+    },
+    {
+      "version": "0.3.0",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/otel-collector",
+      "tag": "otel-collector/v0.3.0",
+      "commit": "22f0bb6b2d99b2eed535dfd8975563102210cdc7",
+      "digest": "sha256:28d7bed39d665310c1c5cbde3e1552dd3e14485da2ea56bb919c52fdd9cc53db",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEUCIQCIUdVovUmntUC50ouh5p54FRigprh8CL2cbnG9z8WSygIgK4vg0j2HdgQo0pQ12JZzQJLv3+SwIICgSB9P6BgEDMQ="
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.1.0"
+      },
+      "description": "The OpenTelemetry Collector (contrib, Apache-2.0) on every node as a system job: host metrics, the metrics of the Norca agent (scraped, or pushed over OTLP to 127.0.0.1), NATS, Forgejo, the mTLS gateway, Consul and PostgreSQL found through the native catalog, an OTLP receiver for the applications on the node, everything exported to OpenObserve with the ingest credentials of the secret store over TLS trusting Norca's CA.",
+      "listed": "2026-12-06"
     }
   ]
 }

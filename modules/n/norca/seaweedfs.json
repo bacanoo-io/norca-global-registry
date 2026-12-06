@@ -39,6 +39,25 @@
       },
       "description": "A single SeaweedFS server (Apache-2.0, release archive referenced, never shipped): master, volume server and filer in one weed process with raw_exec, data in a directory of the node, the master, volume and filer in the native catalog. The storage of the seaweedfs-csi module.",
       "listed": "2026-11-25"
+    },
+    {
+      "version": "0.2.0",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/seaweedfs",
+      "tag": "seaweedfs/v0.2.0",
+      "commit": "d7a6f7d3ab39a61b615e0fa9610579b11e21cb0a",
+      "digest": "sha256:b67b44a2ce4f51512e74dde42947506adb5431d5394e41284e8d97d0bcfdc1f3",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEYCIQC0QTKCcbYUr+BmzL0tGtTxk82BXuQoVjwBZTWp9+HWOAIhAPznNfIDPmo3jKbItNNLqSmYsdL/Vv+8ZctuD2Xh2u5s"
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.1.0"
+      },
+      "description": "A single SeaweedFS server (Apache-2.0, release archive referenced, never shipped): master, volume server and filer in one weed process with raw_exec, data in a directory of the node, the master, volume and filer in the native catalog. The storage of the seaweedfs-csi module.",
+      "listed": "2026-12-06"
     }
   ]
 }

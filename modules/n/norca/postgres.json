@@ -39,6 +39,25 @@
       },
       "description": "A single PostgreSQL server (PostgreSQL License, official image, referenced, never shipped): data on a host volume, superuser, application databases and a pg_monitor user from the built-in secret store, health checks with roles, optional TLS with Norca's workload certificates, optional periodic pg_dumpall to S3 (RustFS).",
       "listed": "2026-11-25"
+    },
+    {
+      "version": "0.5.0",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/postgres",
+      "tag": "postgres/v0.5.0",
+      "commit": "6400844e3d4b5bff739aa47b871dd338342834ab",
+      "digest": "sha256:c7189cc740926f3bcc333006b227db25615fb26508f94763ff2a3c8bdce68bde",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEQCIF9IbtBHaV05dRHyz3du6aLlexYhLe1V4+jWngaN3BOGAiADMIfz0Um4IU8lyKzbISRfYhTybpZLjPxc7x4TGe9NxQ=="
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.1.0"
+      },
+      "description": "A single PostgreSQL server (PostgreSQL License, official image, referenced, never shipped): data on a host volume, superuser, application databases and a pg_monitor user from the built-in secret store, health checks with roles, optional TLS with Norca's workload certificates, optional periodic pg_dumpall to S3 (RustFS).",
+      "listed": "2026-12-06"
     }
   ]
 }

@@ -39,6 +39,25 @@
       },
       "description": "A NATS cluster per Norca region (JetStream, supercluster gateways, TLS and client auth from Variables, or users in accounts with passwords from the built-in secret store).",
       "listed": "2026-11-25"
+    },
+    {
+      "version": "2.1.0",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/nats",
+      "tag": "nats/v2.1.0",
+      "commit": "7cf3449106535b2a22812e68b7d4fbd38a1d4c66",
+      "digest": "sha256:5c90ec5f1b5758b57218fa9aa737016d36ed0d1127e00992002f546b3de40a2c",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEUCIG2qyZA3J/wicQBEF0rYdolJdC1OabV3BCPJxoT1AwdtAiEAs2/kP6NNNjiMIUzYCPvFlJz7AkJ7V4yrGiqYPrelCug="
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.1.0"
+      },
+      "description": "A NATS cluster per Norca region (JetStream, supercluster gateways, TLS and client auth from Variables, or users in accounts with passwords from the built-in secret store).",
+      "listed": "2026-12-06"
     }
   ]
 }

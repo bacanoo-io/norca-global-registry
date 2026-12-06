@@ -117,6 +117,35 @@
       ],
       "license": "BSD-3-Clause",
       "listed": "2026-12-02"
+    },
+    {
+      "version": "0.5.0",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/redis",
+      "tag": "redis/v0.5.0",
+      "commit": "ca5c101a53606a7acc1bc33277c337380470ba02",
+      "digest": "sha256:938b655c4ea51d31740290348fd1ec32edb7c7efe04cce52fd5065e5574cee01",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEUCIAV72Zgz0gZ/O/kV6fvmEYAyt0qkUhaHFPi8Pd1ghNIRAiEAzdwunCRoe1PrYVdOGlyuBqLU/sU38StUFt1nrGw1ul8="
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.1.0",
+        "features": [
+          "releases",
+          "secret-store"
+        ]
+      },
+      "description": "One Redis server: a service in the catalog, a password from a Norca Variable that the server requires, optional persistence on a host volume.",
+      "category": "database",
+      "keywords": [
+        "redis",
+        "cache"
+      ],
+      "license": "BSD-3-Clause",
+      "listed": "2026-12-06"
     }
   ]
 }
