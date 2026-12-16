@@ -58,6 +58,25 @@
       },
       "description": "OpenObserve (AGPL-3.0, referenced, never shipped) as the observability backend (logs, metrics, traces) of a Norca cluster: a single node on a host volume (SQLite) or a cluster with router, ingester, querier, compactor and alertmanager groups (PostgreSQL, NATS, RustFS), TLS with Norca's workload certificates, root user from the built-in secret store, an ingest service account for the collectors.",
       "listed": "2026-12-06"
+    },
+    {
+      "version": "0.3.1",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/openobserve",
+      "tag": "openobserve/v0.3.1",
+      "commit": "0ba98fdc0577da074049f9fd2341e695900a3a95",
+      "digest": "sha256:0c895899efcf1d53006bb2af105ae8a880fa0135ad560d294935427845d7c0c5",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEUCIBMK1oyb5RUdNPvmd6Usz1e+52/XQjnQ13N6P5Qo15IQAiEA4uPm6wHfhtsjsxfLL83jR//vbWTLpJ+EZ4HJDS3fbbE="
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.1.0"
+      },
+      "description": "OpenObserve (AGPL-3.0, referenced, never shipped) as the observability backend (logs, metrics, traces) of a Norca cluster: a single node on a host volume (SQLite) or a cluster with router, ingester, querier, compactor and alertmanager groups (PostgreSQL, NATS, RustFS), TLS with Norca's workload certificates, root user from the built-in secret store, an ingest service account for the collectors.",
+      "listed": "2026-12-16"
     }
   ]
 }
