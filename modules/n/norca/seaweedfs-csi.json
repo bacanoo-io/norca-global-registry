@@ -39,6 +39,25 @@
       },
       "description": "The SeaweedFS CSI driver (Apache-2.0, binaries referenced, never shipped) on every node with raw_exec: the mount service (weed mount, FUSE) and the driver as a monolith CSI plugin (controller and node) with volume statistics and conditions, the filer found in the native catalog.",
       "listed": "2026-11-25"
+    },
+    {
+      "version": "0.1.2",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/seaweedfs-csi",
+      "tag": "seaweedfs-csi/v0.1.2",
+      "commit": "d074dc4387785f8b7149e89287f7cbec9514b39e",
+      "digest": "sha256:4bb7b137152524843d6c1027e9c9eb156bdd77e469b8659425851bc7e4de464c",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEQCIFeAF/KZEKZgNQJd5xLKcDoLCFGpuOeNPkxbk2hjNestAiBlohXa27UdUq5q8JyB9U+YEB9Awhd3vXNP9bZnKXwi/Q=="
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.3.0"
+      },
+      "description": "The SeaweedFS CSI driver (Apache-2.0, binaries referenced, never shipped) on every node with raw_exec: the mount service (weed mount, FUSE) and the driver as a monolith CSI plugin (controller and node) with volume statistics and conditions, the filer found in the native catalog.",
+      "listed": "2026-12-17"
     }
   ]
 }

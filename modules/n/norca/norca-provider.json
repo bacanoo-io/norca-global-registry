@@ -47,6 +47,29 @@
       },
       "description": "The provider application of Norca (norca-provider of norca-platform) as one release: the ACL policy bound to its job and the job, which serves the node providers of the node scaling operator, the load balancer classes of the LoadBalancer operator and the DNS zones of norca-acme its configuration names, and registers them as NodeProvider, LoadBalancerClass and DNSZone objects; and the norca.io/DNSZone object kind.",
       "listed": "2026-11-25"
+    },
+    {
+      "version": "0.5.2",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/norca-provider",
+      "tag": "norca-provider/v0.5.2",
+      "commit": "f80cdf56f1355d00f9380f36c64efa90dcfde8e7",
+      "digest": "sha256:354a91e0983202e5f5b1805d50134b63d72f71de2658cf8e2ae674047558ff40",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEUCIF8NvDKweii55SKOqiQAx1ECgH+vjVekuEa3MBLSmjZCAiEAwiLr6xPOSytV7fQBj+UKNDWbSkQOHMdBCvK9tfpJE2E="
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.3.0",
+        "features": [
+          "releases",
+          "custom-objects"
+        ]
+      },
+      "description": "The provider application of Norca (norca-provider of norca-platform) as one release: the ACL policy bound to its job and the job, which serves the node providers of the node scaling operator, the load balancer classes of the LoadBalancer operator and the DNS zones of norca-acme its configuration names, and registers them as NodeProvider, LoadBalancerClass and DNSZone objects; and the norca.io/DNSZone object kind.",
+      "listed": "2026-12-17"
     }
   ]
 }

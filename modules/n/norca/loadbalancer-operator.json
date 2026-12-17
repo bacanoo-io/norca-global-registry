@@ -53,6 +53,32 @@
       },
       "description": "The LoadBalancer operator of Norca as one release: the norca.io/LoadBalancer object kind (with its optional webhooks and limits), the norca.io/LoadBalancerClass kind of the providers, the ACL policy of the controller, an admission policy for service marks and the controller job.",
       "listed": "2026-11-25"
+    },
+    {
+      "version": "0.5.2",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/loadbalancer-operator",
+      "tag": "loadbalancer-operator/v0.5.2",
+      "commit": "0faeace97dce0a8fe1ce22bcbf125324cd58ef46",
+      "digest": "sha256:e4f23977b1b260c3f8a948c887231841781154281bf21f84408b0f84bad5359f",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEQCIFmGHvJBVRq3RIjzU2nlCsYp8Y/d1Q/z3Kk4NJe1o/DNAiB9b3xXdhQ8QiEVdzmGafmxGaOKetJk+t2IAghBmfnKjw=="
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.1.0",
+        "features": [
+          "releases",
+          "custom-objects",
+          "admission-cel",
+          "object-webhooks",
+          "object-limits"
+        ]
+      },
+      "description": "The LoadBalancer operator of Norca as one release: the norca.io/LoadBalancer object kind (with its optional webhooks and limits), the norca.io/LoadBalancerClass kind of the providers, the ACL policy of the controller, an admission policy for service marks and the controller job.",
+      "listed": "2026-12-17"
     }
   ]
 }
