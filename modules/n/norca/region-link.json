@@ -20,6 +20,25 @@
       },
       "description": "Links services of independent Norca regions over mTLS through Envoy: a region exports a service to named peer regions, a peer imports it as a local service that its mesh clients reach through their sidecars. The peers trust each other's public CA bundles, given as values; no trust root, token or secret is shared between the regions. One release per region.",
       "listed": "2026-12-17"
+    },
+    {
+      "version": "0.2.0",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/region-link",
+      "tag": "region-link/v0.2.0",
+      "commit": "953e10dee0684d2edb0a519a0df2889d892edffb",
+      "digest": "sha256:4f7858628d8d92e6eb159a2d8ed2aa2b25f9b56af10dd541669a79826ba0bb13",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEQCIGEn6lRtXNlz6P0Py9735Al6AvgpevPBrF63C+lkbT0vAiBzxOAZfemMQEy48jLdJzoC4q9wVRscrfVre/SPa9oGTA=="
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.3.0"
+      },
+      "description": "Links services of independent Norca regions over mTLS through Envoy: a region exports a service to named peer regions, a peer imports it as a local service that its mesh clients reach through their sidecars. The link gateways present link certificates of the region link CA, which every linked region trusts; no key or secret moves between the regions. The link table is in Variables that Envoy applies while running, so a link change replaces no allocation. One release per region.",
+      "listed": "2026-12-18"
     }
   ]
 }
