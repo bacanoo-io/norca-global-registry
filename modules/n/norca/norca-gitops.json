@@ -70,6 +70,29 @@
       },
       "description": "The GitOps operator of Norca (norca-gitops of norca-deployer) as one release: the gitops.norca.io/Binding object kind, the ACL policy bound to its job and the job, which follows the source of each Binding (a Git repository, or a published stack) and applies it to the cluster with the tokens the Binding names.",
       "listed": "2026-12-16"
+    },
+    {
+      "version": "0.4.0",
+      "repository": "github.com/bacanoo-io/norca-registry",
+      "path": "modules/norca-gitops",
+      "tag": "norca-gitops/v0.4.0",
+      "commit": "2f7fe363965e1663232d239a33cb3bae7afb8652",
+      "digest": "sha256:30ce74ca7eeb42ed7029ba967d21204ec46b81af3760422c5ba016b20ee81f35",
+      "signatures": [
+        {
+          "key_id": "sha256:7a9dfce752f704d1ccc495558225d9e06adafe614a10bd08613f18611876e6c0",
+          "signature": "MEQCIDxlQEFJa2xxCYXWthkfG5kB/vQAJFI6eX8x/NSbnpdzAiBSlkAGIa5QY134fYVPr15FFp05TPpWkwGhZGT2UEo0og=="
+        }
+      ],
+      "requires": {
+        "norca": ">= 0.3.0",
+        "features": [
+          "releases",
+          "custom-objects"
+        ]
+      },
+      "description": "The GitOps operator of Norca (norca-gitops of norca-deployer) as one release: the gitops.norca.io/Binding object kind, the ACL policy bound to its job and the job, which follows the source of each Binding (a Git repository, or a published stack) and applies it to the cluster with the tokens the Binding names.",
+      "listed": "2026-12-27"
     }
   ]
 }
